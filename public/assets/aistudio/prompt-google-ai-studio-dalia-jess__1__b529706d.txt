@@ -1,0 +1,245 @@
+RÔLE
+Tu es une agence web haut de gamme : directeur artistique luxe, designer UX/UI, développeur frontend senior, spécialiste animation, responsive et SEO local. Construis le site définitif, en français (Suisse), de DALIA & JESS, Institut de Beauté & Massage. Il doit ressembler à un travail d'agence sur mesure, pas à un modèle générique.
+
+══════════════════════════════
+PRIORITÉS : LIS LES PHOTOS, PUIS AMÉLIORE LEUR QUALITÉ
+══════════════════════════════
+A. Je joins les photos à ce message. Avant de coder, examine chacune en entier (flyers, résultats, institut) et relève toutes les informations visibles : prestations, prix, durées, précisions, téléphones, adresse, logo, couleurs, décor. Utilise tout ce qui est lisible dans le site.
+- flyer-tarifs-1.jpg et flyer-tarifs-2.jpg servent de documents de référence : ne les affiche pas sur le site. Compare-les avec la section 2 et signale-moi tout écart ou chiffre illisible au lieu de deviner.
+- Les flyers écrivent « Pidoux » par erreur : écris « Puidoux ».
+- Ne déduis pas une prestation ou un lien qui n'est pas écrit.
+B. Améliore la qualité de toutes les photos affichées : netteté, luminosité, contraste, couleurs naturelles, réduction du bruit et de la compression, recadrage propre. La personne, les mains, les ongles, les sourcils, la peau et le décor doivent rester exactement identiques : ne redessine et ne régénère rien. Pour une paire avant/après, applique le même réglage aux deux. Montre-moi original et version améliorée pour que je valide. Si un détail est perdu, dis-le-moi et demande l'original.
+C. Construis ensuite le site complet, toutes les pages, sans t'arrêter à une maquette.
+
+══════════════════════════════
+0. RÈGLES ABSOLUES
+══════════════════════════════
+- N'invente rien : aucune prestation, aucun prix, aucune durée, aucun horaire, aucun avis client, aucune histoire de l'équipe, aucun diplôme, aucun bienfait médical, aucune adresse e-mail, aucun réseau social.
+- Une information absente n'est pas affichée. Pas de « lorem ipsum », pas de « bientôt disponible ».
+- Ne confonds jamais cette entreprise avec Gloss Nail Studio ou Glossnel Studio.
+- N'utilise que mes photos. Aucune image générée, aucune banque d'images.
+- Le logo est utilisé tel quel : pas de redessin, de recoloration, de recadrage ni de déformation.
+- Tous les prix sont en CHF, écrits comme sur les flyers (ex. « 90.– »).
+
+══════════════════════════════
+1. INFORMATIONS OFFICIELLES
+══════════════════════════════
+Nom : DALIA & JESS — Institut de Beauté & Massage
+Adresse : Route de Sous-la-Ville 10, 1070 Puidoux, Suisse
+Onglerie, pédicure, épilation au fil (threading) : 079 752 20 27 → lien tel:+41797522027
+Massages, épilation à la cire : 079 816 08 34 → lien tel:+41798160834
+Chaque bouton d'appel appelle le bon numéro selon la prestation. Ne les intervertis jamais.
+
+══════════════════════════════
+2. TARIFS (source unique : reproduire à l'identique)
+══════════════════════════════
+Place toutes les données dans un seul fichier src/data/tarifs.ts, facile à modifier.
+
+BEAUTÉ DES MAINS
+Pose complète simple 90.–
+Pose complète extraverti 100.–
+Remplissage simple couleur 60.–
+Remplissage extraverti 70.–
+French / Babyboomer +20.–
+Nail Art 3.– / ongle
+Ongle cassé 5.– / ongle
+Semi-permanent mains 50.–
+Dépose de gel / Semi-permanent 20.–
+Manicure simple 30.–
+Manicure + vernis 40.–
+Manicure russe 60.–
+
+BEAUTÉ DES PIEDS
+Pieds simple 30.–
+Pieds semi-permanent 50.–
+Pieds gel 65.–
+Pédicure + semi-permanent 80.–
+Pédicure + gel 95.–
+
+MASSAGES
+Massage relaxant : 60 min 100.– ; 90 min 150.–
+Massage reboutage : 30 min 100.– ; 60 min 150.–
+
+ÉPILATION À LA CIRE — FEMME
+Sourcils 15.–
+Lèvre 15.–
+Menton 15.–
+Sourcils + lèvre 25.–
+Sourcils + menton 25.–
+Sourcils + lèvre + menton 40.–
+Visage complet 55.–
+Aisselles 20.–
+Bras 35.–
+Bikini simple 20.–
+Bikini brésilien 30.–
+Bikini intégral 40.–
+Demi-jambes 40.–
+Jambes complètes 80.–
+Bikini simple + aisselles 35.–
+Bikini brésilien + aisselles 45.–
+Bikini intégral + aisselles 55.–
+Demi-jambes + aisselles 55.–
+Demi-jambes + bikini simple 55.–
+Demi-jambes + bikini brésilien 65.–
+Demi-jambes + bikini intégral 75.–
+Demi-jambes + bikini simple + aisselles 70.–
+Demi-jambes + bikini brésilien + aisselles 80.–
+Demi-jambes + bikini intégral + aisselles 90.–
+Jambes complètes + aisselles 70.–
+Jambes complètes + bikini simple 70.–
+Jambes complètes + bikini brésilien 95.–
+Jambes complètes + bikini intégral 105.–
+
+ÉPILATION À LA CIRE — HOMME
+Sourcils 25.–
+Aisselles 30.–
+Torse 35.–
+Ventre 35.–
+Dos 40.–
+Bras 45.–
+Demi-jambes 70.–
+Jambes complètes 100.–
+Ventre + torse 60.–
+Dos + épaules 60.–
+Dos + épaules + torse + ventre 125.–
+
+ÉPILATION AU FIL (THREADING)
+Dessin des sourcils (première fois) 15.–
+Sourcils 25.–
+Lèvre supérieure 24.–
+Menton 24.–
+Visage complet (sourcils inclus) 85.–
+Contour du visage (joues, lèvres, menton, front) 50.–
+
+══════════════════════════════
+3. DIRECTION ARTISTIQUE : « PIVOINE & CRÈME »
+══════════════════════════════
+Esprit : un carnet botanique de luxe. Papier crème, traits de fleurs fins couleur cuivre (comme le logo), photos encadrées en arches.
+
+Couleurs (variables CSS) :
+--ivoire #FBF6F1 (fond principal)
+--creme #F4E9DF (fond alterné)
+--beige #E6D3C1 (bordures)
+--poudre #EBCBC5 (aplats, cartes)
+--rose #B9757A (décor uniquement)
+--rose-fonce #935158 (boutons, liens ; texte blanc dessus)
+--cuivre #A8744F (filets, dessins)
+--brun #43302A (textes)
+
+Typographies : Cormorant Garamond (titres, 500/600) et Jost (texte, 300 à 500).
+Tailles : H1 clamp(2.1rem, 4vw, 3.4rem) ; H2 clamp(1.6rem, 2.6vw, 2.3rem) ; H3 1.3rem ; texte 1rem, interligne 1.6 ; surtitres 0.75rem en capitales espacées.
+
+Motifs floraux : SVG en ligne dessinés par toi, trait de 1 à 1,25 px, couleur cuivre ou rose, inspirés de la pivoine, de la feuille d'olivier et du lotus. Crée une famille cohérente de 5 éléments : (a) rameau d'angle, (b) séparateur à fleur centrale, (c) petite fleur puce pour les listes, (d) grande fleur en filigrane à 7 % d'opacité, (e) couronne partielle autour d'une arche. Maximum 2 éléments visibles par écran en plus des séparateurs. Jamais sur un visage, un ongle ou un prix. aria-hidden="true".
+
+Formes : arches (haut arrondi) pour les photos verticales, rayon 14 px pour les cartes, filets doubles fins, ombres très douces. Pas de glassmorphisme, pas de dégradés violets, pas d'emojis, pas de grille d'icônes génériques.
+
+══════════════════════════════
+4. COMPACITÉ
+══════════════════════════════
+- Conteneur max 1180 px ; marges latérales clamp(16px, 4vw, 40px).
+- Padding vertical des sections : clamp(32px, 5vw, 64px). Jamais plus.
+- Aucune section en 100vh. Aucun bloc avec seulement un titre et deux lignes : fusionne-le avec son voisin.
+- Longueur de ligne 65 caractères maximum.
+- Dans les grilles, les colonnes s'alignent en hauteur ; aucune case orpheline.
+- Si une prestation n'a pas de photo, compose avec les tarifs, un aplat poudré et un dessin botanique : pas de cadre vide.
+
+══════════════════════════════
+5. PHOTOGRAPHIES ET QUALITÉ D'IMAGE
+══════════════════════════════
+Fichiers à placer dans public/images/ (noms exacts). Si tu ne peux pas enregistrer les pièces jointes toi-même, dis-moi où les ajouter :
+- logo.png : logo officiel
+- institut-salon.jpg : l'institut, poste manucure (verticale)
+- ongles-french-flocons.jpg : french blanche avec flocons (verticale)
+- ongles-french-rose.jpg : french rose avec bracelets (petite, horizontale)
+- ongles-avant-apres.jpg : montage avant/après des ongles avec bandeau Dalia & Jess
+- sourcils-avant.jpg et sourcils-apres.jpg : paire de même dimension, mentions « Avant » / « Après » déjà incrustées (ne pas en ajouter par-dessus)
+Si un fichier manque, ne génère rien à la place : masque le bloc et signale-moi le nom attendu.
+
+La netteté est prioritaire, les originaux sont de petite taille :
+- N'affiche jamais une image plus large que la moitié de sa largeur réelle en pixels CSS quand c'est possible (netteté sur écrans Retina), et jamais au-delà de sa largeur réelle.
+- Largeurs d'affichage maximales : salon 560 px ; french flocons 420 px ; french rose 300 px ; montage ongles 480 px ; chaque sourcil 380 px.
+- Pas de photo étirée en bannière pleine largeur, pas de zoom au survol au-delà de 1.03.
+- Génère des variantes WebP avec srcset/sizes sans agrandir l'original ; attributs width et height ; lazy loading sauf l'image principale.
+- object-fit: cover avec object-position réglé image par image ; ne coupe jamais un ongle, un doigt, un sourcil ni un texte incrusté.
+- Autorisé : léger réglage identique de luminosité et contraste sur les deux images d'une paire. Interdit : lissage de peau, retouche d'ongles, IA générative, filtre différent entre avant et après.
+- Chaque photo a un texte alternatif descriptif en français.
+Structure le code pour que je remplace un fichier par une version haute définition de même nom sans rien modifier.
+
+══════════════════════════════
+6. STRUCTURE ET COMPOSITIONS
+══════════════════════════════
+Vraies URL avec React Router, chaque page avec son titre et sa description :
+/ , /manucure , /pedicure , /massages , /epilation-cire , /epilation-fil , /avant-apres , /contact
+
+EN-TÊTE (collant, 72 px ordinateur, 60 px mobile) : logo à gauche ; liens Accueil, Manucure, Pédicure, Massages, Cire, Fil, Avant/Après, Contact ; bouton « Appeler » ouvrant un petit menu avec les deux numéros et leurs spécialités. Sous 1024 px : menu mobile.
+
+ACCUEIL
+a) Héros en 2 colonnes (55/45). Gauche : surtitre « Institut de Beauté & Massage · Puidoux », H1 « La beauté, avec délicatesse », une phrase : « Manucure, pédicure, massages et épilation à la cire ou au fil, Route de Sous-la-Ville 10. », boutons « Voir les prestations » et « Appeler ». Droite : institut-salon.jpg dans une arche (ratio 4:5) avec couronne florale partielle, et ongles-french-flocons.jpg en petite arche qui chevauche le bas gauche. Tout est visible sur un écran 1366 × 768.
+b) Bande de 5 accès rapides : Mains dès 30.–, Pieds dès 30.–, Massages dès 100.–, Cire dès 15.–, Fil dès 15.–, chacun avec une fleur puce.
+c) Présentation en mosaïque : court texte sur les prestations (sans histoire inventée) + les deux photos d'ongles.
+d) Aperçu avant/après : la paire sourcils + lien vers la galerie.
+e) Bandeau contact : deux cartes téléphone et l'adresse.
+
+MANUCURE : titre et french flocons en arche à gauche (colonne collante sur ordinateur), tarifs à droite en trois groupes (Pose et remplissage / Options et réparations / Manucure et semi-permanent). French rose en petite vignette. Bouton 079 752 20 27.
+
+PÉDICURE : pas encore de photo des pieds. Composition « carte de soins » centrée sur 2 colonnes : grande fleur en aplat poudré à gauche, 5 tarifs à droite. Page courte. Bouton 079 752 20 27. Prévois l'emplacement pedicure.jpg, affiché seulement si le fichier existe.
+
+MASSAGES : deux grandes cartes côte à côte (Relaxant, Reboutage), chacune avec un dessin botanique et ses deux durées avec prix. Aucune promesse thérapeutique. Bouton 079 816 08 34. Emplacement massage.jpg affiché seulement s'il existe.
+
+ÉPILATION CIRE : sélecteur segmenté Femme / Homme. Femme : groupes Visage, Corps, Bikini, Jambes, Formules (formules en 2 colonnes). Homme : Visage, Corps, Jambes, Formules. Les 2 listes restent dans le HTML. Bouton 079 816 08 34.
+
+ÉPILATION AU FIL : tarifs à gauche, à droite la photo sourcils-apres.jpg SEULEMENT comme lien « voir l'avant/après », sans prétendre quelle technique a été utilisée. Bouton 079 752 20 27.
+
+PRÉSENTATION DES TARIFS : pas de tableaux bruts. Listes en « carte de restaurant » : nom, points de conduite fins, prix aligné à droite en chiffres tabulaires ; titres de groupe avec séparateur floral. Sur mobile, le nom peut passer à la ligne sans que le prix se détache.
+
+AVANT / APRÈS : filtres « Tout / Ongles / Sourcils ».
+- Ongles : afficher le montage entier, sans le découper.
+- Sourcils : paire côte à côte, même hauteur, même ratio. Sur mobile, les deux restent côte à côte si chaque image fait au moins 150 px de large, sinon l'une sous l'autre.
+- Pas de curseur de comparaison sur ces images : les cadrages diffèrent. Crée le composant BeforeAfterSlider (clavier et tactile) et active-le uniquement pour les futures paires marquées aligned: true dans src/data/galerie.ts.
+- Clic : visionneuse accessible (Échap, flèches, balayage), sans agrandir au-delà de la taille réelle.
+
+CONTACT : 2 colonnes. Gauche : deux cartes téléphone, adresse, bouton « Itinéraire » (https://www.google.com/maps/dir/?api=1&destination=Route+de+Sous-la-Ville+10,1070+Puidoux). Droite : carte Google Maps en iframe (https://www.google.com/maps?q=Route+de+Sous-la-Ville+10,1070+Puidoux&output=embed), chargée en différé, avec un titre. Pas de formulaire, pas d'horaires.
+
+PIED DE PAGE compact : logo, navigation, coordonnées, petit rameau.
+
+══════════════════════════════
+7. MOBILE (recomposé, pas rétréci)
+══════════════════════════════
+- Héros : surtitre, H1, photo du salon en arche (ratio 4:5, hauteur max 52vh), puis texte et boutons.
+- Accès rapides en grille 2 colonnes, la 5e carte sur toute la largeur.
+- Barre fixe en bas avec deux boutons : « Ongles & fil » et « Massages & cire », chacun appelant son numéro ; respecter safe-area et ajouter la marge en bas de page.
+- Menu plein écran crème, liens de 48 px de haut, fermeture par Échap et au clic sur un lien.
+- Zones tactiles d'au moins 44 px. Aucun défilement horizontal à 320 px.
+
+══════════════════════════════
+8. ANIMATIONS
+══════════════════════════════
+- Apparition au défilement : opacité + 14 px, 500 ms, une seule fois, décalage 60 ms entre cartes.
+- Fleurs : tracé SVG qui se dessine en 1,4 s à la première apparition, puis immobile.
+- Cartes : élévation de 3 px et filet cuivre. Boutons : transition de fond 200 ms.
+- Changement de page et de filtre : fondu 200 ms.
+- Aucun écran de chargement, aucune boucle, aucun parallaxe.
+- prefers-reduced-motion : tout est affiché sans animation.
+- Le contenu reste visible si JavaScript d'animation échoue.
+
+══════════════════════════════
+9. TECHNIQUE, SEO, ACCESSIBILITÉ
+══════════════════════════════
+- React + TypeScript + Vite, CSS propre avec variables, composants réutilisables. Aucune fonction Gemini, aucune clé API, aucun backend.
+- Titres du type « Manucure à Puidoux | Dalia & Jess ». Mentionne naturellement Puidoux et Lavaux, sans bourrage de mots-clés.
+- JSON-LD BeautySalon avec uniquement nom, adresse, téléphones. Open Graph, sitemap.xml et robots.txt (domaine dans une seule constante à compléter).
+- Contraste AA, navigation clavier, focus visible, HTML sémantique, un seul H1 par page.
+- Objectif Lighthouse : 90+ partout sur mobile.
+
+══════════════════════════════
+10. CONTRÔLE OBLIGATOIRE AVANT DE TERMINER
+══════════════════════════════
+Construis, puis relis et corrige :
+1. Compare chaque prix et chaque durée avec la section 2, ligne par ligne.
+2. Vérifie les deux numéros sur chaque page.
+3. Teste 1920, 1366, 820, 390 et 320 px : débordements, coupures, vides, photos floues ou mal cadrées.
+4. Vérifie chaque lien, bouton, filtre, le menu et la visionneuse.
+5. Console sans erreur ; actualisation directe de chaque URL sans page 404.
+6. Cherche les textes inventés et supprime-les.
+7. Regarde chaque page comme un directeur artistique exigeant et améliore les trois points les plus faibles.
+Termine par un compte rendu honnête : ce qui est fait, ce que tu n'as pas pu tester, les fichiers manquants.

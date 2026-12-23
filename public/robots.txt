@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Remplacer le domaine dans SITE_DOMAIN (src/data/site.ts) et ci-dessous lors de la mise en ligne
+Sitemap: https://dalia-et-jess.ch/sitemap.xml

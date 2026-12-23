@@ -1,0 +1,582 @@
+@import "tailwindcss";
+
+:root {
+  --ivoire: #FBF7F2;
+  --creme: #F4EAE0;
+  --beige: #E4D2C0;
+  --poudre: #ECD0CA;
+  --rose: #B9757A;
+  --rose-fonce: #935158;
+  --rose-fonce-hover: #7D4249;
+  --cuivre: #A8744F;
+  --brun: #3E2C26;
+  --brun-doux: #685148;
+  --ombre-douce: 0 10px 28px -18px rgba(62, 44, 38, 0.14);
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: 'Jost', system-ui, -apple-system, sans-serif;
+  --container-max: 1120px;
+  --gutter: clamp(16px, 3.5vw, 36px);
+  --section-py: clamp(28px, 3.6vw, 48px);
+}
+
+@layer base {
+  html {
+    background-color: var(--ivoire);
+    color: var(--brun);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.62;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(168, 116, 79, 0.3) transparent;
+  }
+
+  /* Barre de défilement personnalisée ultra-fine et discrète (crème / beige) */
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--ivoire);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: rgba(168, 116, 79, 0.28);
+    border-radius: 999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(168, 116, 79, 0.48);
+  }
+
+  ::-webkit-scrollbar-button {
+    display: none;
+    height: 0;
+    width: 0;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--ivoire);
+    color: var(--brun);
+    overflow-x: clip;
+  }
+
+  section[id] {
+    scroll-margin-top: 72px;
+  }
+
+  section#accueil {
+    scroll-margin-top: 0;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    color: var(--brun);
+    letter-spacing: -0.01em;
+    line-height: 1.16;
+    text-wrap: balance;
+  }
+
+  h1 {
+    font-size: clamp(2.15rem, 3.6vw, 3.15rem);
+  }
+
+  h2 {
+    font-size: clamp(1.65rem, 2.5vw, 2.2rem);
+  }
+
+  h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+  }
+
+  p {
+    max-width: 62ch;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--rose-fonce);
+    outline-offset: 3px;
+    border-radius: 3px;
+  }
+}
+
+.site-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section-band {
+  padding-block: var(--section-py);
+}
+
+.section-ivoire {
+  background-color: var(--ivoire);
+}
+
+.section-creme {
+  background-color: var(--creme);
+}
+
+.surtitre {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--cuivre);
+}
+
+/* Arch frame for vertical photography */
+.arch-frame {
+  border-radius: 999px 999px 12px 12px;
+  overflow: hidden;
+  background-color: var(--creme);
+  box-shadow: var(--ombre-douce);
+}
+
+.arch-double-border {
+  position: relative;
+}
+
+.arch-double-border::before {
+  content: '';
+  position: absolute;
+  inset: -6px;
+  border-radius: 999px 999px 16px 16px;
+  border: 1px solid rgba(168, 116, 79, 0.34);
+  pointer-events: none;
+}
+
+/* Subtle editorial frame (fine double hairline) */
+.editorial-frame {
+  position: relative;
+  border: 1px solid var(--beige);
+  border-radius: 12px;
+  background-color: var(--ivoire);
+}
+
+.editorial-frame::after {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgba(168, 116, 79, 0.22);
+  border-radius: 8px;
+  pointer-events: none;
+}
+
+/* Editorial botanical line-art plate (replaces AI imagery with calm bespoke drawing) */
+.floral-plate {
+  position: relative;
+  border-radius: 12px;
+  border: 1px solid rgba(228, 210, 192, 0.9);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.floral-plate-inner {
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(168, 116, 79, 0.22);
+  border-radius: 8px;
+  pointer-events: none;
+}
+
+/* Refined non-interactive editorial composition for Massage items */
+.massage-editorial-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  border-top: 1px solid rgba(168, 116, 79, 0.34);
+  border-bottom: 1px solid rgba(168, 116, 79, 0.34);
+}
+
+.massage-editorial-item {
+  position: relative;
+  padding: 1.15rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.massage-editorial-item + .massage-editorial-item {
+  border-top: 1px solid rgba(228, 210, 192, 0.85);
+}
+
+@media (min-width: 640px) {
+  .massage-editorial-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .massage-editorial-item {
+    padding: 1.45rem 1.25rem;
+  }
+
+  .massage-editorial-item + .massage-editorial-item {
+    border-top: 0;
+    border-left: 1px solid rgba(168, 116, 79, 0.28);
+  }
+}
+
+/* Emplacement vide élégant pour les futures photos de la Galerie */
+.gallery-empty-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 12px;
+  border: 1px solid rgba(228, 210, 192, 0.95);
+  background-color: rgba(251, 247, 242, 0.72);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.gallery-empty-frame::after {
+  content: '';
+  position: absolute;
+  inset: 7px;
+  border: 1px solid rgba(168, 116, 79, 0.2);
+  border-radius: 8px;
+  pointer-events: none;
+}
+
+/* Restrained text & action links */
+.link-editorial {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--rose-fonce);
+  font-size: 0.94rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  border-bottom: 1px solid rgba(147, 81, 88, 0.4);
+  padding-bottom: 2px;
+  transition: color 200ms ease, border-color 200ms ease;
+  white-space: nowrap;
+}
+
+.link-editorial:hover {
+  color: var(--rose-fonce-hover);
+  border-color: var(--rose-fonce-hover);
+}
+
+.link-phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--brun);
+  font-size: 0.96rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  border-bottom: 1px solid rgba(168, 116, 79, 0.45);
+  padding-bottom: 2px;
+  transition: color 200ms ease, border-color 200ms ease;
+  white-space: nowrap;
+}
+
+.link-phone:hover {
+  color: var(--rose-fonce);
+  border-color: var(--rose-fonce);
+}
+
+.btn-quiet-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.6rem 1.5rem;
+  border-radius: 999px;
+  background-color: var(--rose-fonce);
+  color: #FFFFFF;
+  font-size: 0.92rem;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+  transition: background-color 200ms ease, transform 200ms ease;
+}
+
+.btn-quiet-primary:hover {
+  background-color: var(--rose-fonce-hover);
+}
+
+/* Header anchor navigation */
+.nav-anchor {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  font-size: 0.88rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: var(--brun);
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: color 200ms ease;
+}
+
+.nav-anchor::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 7px;
+  height: 1px;
+  background-color: var(--rose-fonce);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 220ms ease;
+}
+
+.nav-anchor:hover,
+.nav-anchor.is-active {
+  color: var(--rose-fonce);
+}
+
+.nav-anchor:hover::after,
+.nav-anchor.is-active::after {
+  transform: scaleX(1);
+}
+
+/* Underlined editorial tab selector (Femme / Homme) */
+.tab-underline {
+  position: relative;
+  min-height: 44px;
+  padding: 0.5rem 0.25rem;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: var(--brun-doux);
+  cursor: pointer;
+  transition: color 200ms ease;
+}
+
+.tab-underline::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 4px;
+  height: 1.5px;
+  background-color: var(--rose-fonce);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.tab-underline:hover,
+.tab-underline[aria-selected='true'] {
+  color: var(--brun);
+}
+
+.tab-underline[aria-selected='true']::after {
+  transform: scaleX(1);
+}
+
+/* Restaurant-menu tariff line with dotted leader */
+.tarif-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.55rem;
+  padding-block: 0.3rem;
+  min-width: 0;
+}
+
+.tarif-label {
+  color: var(--brun);
+  font-size: 0.94rem;
+  line-height: 1.38;
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.tarif-leader {
+  flex: 1 1 12px;
+  min-width: 8px;
+  border-bottom: 1px dotted rgba(168, 116, 79, 0.52);
+  transform: translateY(-4px);
+}
+
+.tarif-price {
+  flex: 0 0 auto;
+  color: var(--brun);
+  font-size: 0.94rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  text-align: right;
+}
+
+/* Unified Avant / Après comparison composition (both images always inside one block) */
+.comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(8px, 1.8vw, 14px);
+  width: 100%;
+  max-width: 470px;
+  margin-inline: auto;
+  position: relative;
+  z-index: 1;
+}
+
+.comparison-image {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  min-width: 0;
+}
+
+.comparison-frame {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--beige);
+  background-color: var(--ivoire);
+  box-shadow: var(--ombre-douce);
+  padding: 0;
+  cursor: zoom-in;
+}
+
+.comparison-label {
+  display: block;
+  text-align: center;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brun-doux);
+}
+
+/* Hover zoom strictly capped at 1.03 */
+.photo-zoom {
+  transition: transform 450ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.photo-zoom-trigger:hover .photo-zoom,
+.photo-zoom-trigger:focus-visible .photo-zoom {
+  transform: scale(1.03);
+}
+
+/* Fade transition for tab switching */
+@keyframes softFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.fade-transition {
+  animation: softFade 220ms ease forwards;
+}
+
+/* Safe once-only scroll reveal */
+.reveal-block {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-block.reveal-armed {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 520ms cubic-bezier(0.16, 1, 0.3, 1),
+              transform 520ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-block.reveal-armed.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Botanical SVG stroke draw once */
+.botanical-svg path,
+.botanical-svg circle,
+.botanical-svg ellipse {
+  stroke-dasharray: var(--path-length, 420);
+  stroke-dashoffset: 0;
+}
+
+.botanical-svg.draw-armed path,
+.botanical-svg.draw-armed circle,
+.botanical-svg.draw-armed ellipse {
+  stroke-dashoffset: var(--path-length, 420);
+}
+
+.botanical-svg.draw-armed.draw-visible path,
+.botanical-svg.draw-armed.draw-visible circle,
+.botanical-svg.draw-armed.draw-visible ellipse {
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 1400ms cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+/* Mobile bottom bar safe area */
+.mobile-bar-spacer {
+  padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px));
+}
+
+@media (min-width: 1024px) {
+  .mobile-bar-spacer {
+    padding-bottom: 0;
+  }
+}
+
+/* Accessible hidden panel (keeps both Cire lists present in HTML) */
+.sr-panel-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .fade-transition {
+    animation: none;
+  }
+  .reveal-block,
+  .reveal-block.reveal-armed,
+  .reveal-block.reveal-armed.reveal-visible {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .botanical-svg path,
+  .botanical-svg circle,
+  .botanical-svg ellipse,
+  .botanical-svg.draw-armed path,
+  .botanical-svg.draw-armed circle,
+  .botanical-svg.draw-armed ellipse {
+    stroke-dashoffset: 0 !important;
+    transition: none !important;
+  }
+  .photo-zoom,
+  .link-editorial,
+  .link-phone,
+  .btn-quiet-primary,
+  .nav-anchor::after,
+  .tab-underline::after {
+    transition: none !important;
+  }
+  .photo-zoom-trigger:hover .photo-zoom {
+    transform: none;
+  }
+}

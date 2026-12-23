@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr-CH">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Dalia &amp; Jess — Institut de Beauté &amp; Massage à Puidoux</title>
+    <meta
+      name="description"
+      content="Dalia &amp; Jess, institut de beauté et massage à Puidoux (Lavaux) : manucure, pédicure, massages, épilation à la cire et au fil. Route de Sous-la-Ville 10."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#FBF6F1" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_CH" />
+    <meta property="og:site_name" content="Dalia &amp; Jess" />
+    <meta property="og:title" content="Dalia &amp; Jess — Institut de Beauté &amp; Massage à Puidoux" />
+    <meta
+      property="og:description"
+      content="Manucure, pédicure, massages, épilation à la cire et au fil à Puidoux (Lavaux), Route de Sous-la-Ville 10."
+    />
+    <meta property="og:image" content="/images/institut-salon.jpg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Dalia &amp; Jess — Institut de Beauté &amp; Massage à Puidoux" />
+    <meta
+      name="twitter:description"
+      content="Manucure, pédicure, massages, épilation à la cire et au fil à Puidoux (Lavaux), Route de Sous-la-Ville 10."
+    />
+    <meta name="twitter:image" content="/images/institut-salon.jpg" />
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Preload main hero image (original full resolution) -->
+    <link
+      rel="preload"
+      as="image"
+      type="image/jpeg"
+      href="/images/institut-salon.jpg"
+    />
+
+    <!-- Schema.org BeautySalon (strictly official facts: name, address, phones) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BeautySalon",
+        "name": "DALIA & JESS — Institut de Beauté & Massage",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Route de Sous-la-Ville 10",
+          "postalCode": "1070",
+          "addressLocality": "Puidoux",
+          "addressCountry": "CH"
+        },
+        "telephone": ["+41797522027", "+41798160834"],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+41797522027",
+            "contactType": "customer service",
+            "description": "Onglerie, pédicure, épilation au fil (threading)"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+41798160834",
+            "contactType": "customer service",
+            "description": "Massages, épilation à la cire"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

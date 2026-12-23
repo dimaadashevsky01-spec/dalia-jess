@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Domaine à remplacer par l'URL définitive (identique à SITE_DOMAIN dans src/data/site.ts) -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://dalia-et-jess.ch/</loc></url>
+</urlset>
